@@ -1,0 +1,59 @@
+name: Public dependency baseline
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/public-dependency-baseline.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    name: OSV baseline (${{ matrix.repository }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - repository: kianWei721/adaptive-game-access
+            ref: bc4d82d6065f8094290d268d3227ebfb7a206545
+          - repository: kianWei721/agent-kian
+            ref: 6d82c116c5966f7b2a566f1547c7f7f892714a4b
+          - repository: kianWei721/agentforge
+            ref: 005a37188221768eaba900b432470b6fd30b058c
+          - repository: kianWei721/agentforge-public
+            ref: 2cc1939a27ef3016e77a8e66c85d8d50bf9a349b
+          - repository: kianWei721/ai-drama-studio
+            ref: 600780a014a457e09f21c0ddc4a109940e57ddcd
+          - repository: kianWei721/ArchStudyCheckin
+            ref: bcd8a4288efd5be24bc726b1645233319fcf7fb9
+          - repository: kianWei721/engrag-studio
+            ref: 1ce9e3bbbcb0d0b28ab55dae40449a6262ee26e6
+          - repository: kianWei721/estate-workspace
+            ref: f6f52b5101109bfd61a3c80782a308382e1383e8
+          - repository: kianWei721/model-gateway
+            ref: 1c8e4bc14a3f30ac581f191ab970d17c6876e34f
+          - repository: kianWei721/Spring-Boot-Blockchain-logistics-system
+            ref: 1e48a250ea78ea3064f8b880e2e48651556fcdc6
+          - repository: kianWei721/uav-gis-poc
+            ref: b72b6fd4707914903000cfc1b033fde8af8fc106
+    steps:
+      - name: Checkout explicitly listed public repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: ${{ matrix.repository }}
+          ref: ${{ matrix.ref }}
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Scan manifests without running project code
+        shell: bash
+        run: |
+          set -euo pipefail
+          image=ghcr.io/google/osv-scanner@sha256:a70ffffc2bfd33482953e5d6b64c6fcdb30239717a07b0f0d3ab2859ce3e4cde
+          docker pull "$image"
+          docker run --rm --cap-drop ALL --security-opt no-new-privileges \
+            -v "$PWD:/src:ro" "$image" scan source --recursive /src
