@@ -19,8 +19,8 @@ jobs:
       max-parallel: 4
       matrix:
         include:
-          - repository: kianWei721/model-gateway
-            ref: 6b0f17a443a6ef029718a5db7498dcbb5cb8fe13
+          - repository: kianWei721/ai-drama-studio
+            ref: 59378023fc87a0290fd439830711721084d54f6b
     steps:
       - name: Checkout explicitly listed public repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
