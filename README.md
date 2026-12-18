@@ -33,6 +33,10 @@ I keep [one open ticket per conversation](https://github.com/kianWei721/agentfor
       <td><strong><a href="https://github.com/kianWei721/engrag-studio">EngRAG Studio</a></strong><br>RAG evaluation</td>
       <td><a href="https://github.com/kianWei721/engrag-studio/blob/main/tasks/phase-01.md#b05-c-观测完成语义待修订">Right source, wrong answer</a><br>In one of 20 test cases, the model read “384 dimensions” and answered “512.”</td>
     </tr>
+    <tr>
+      <td><strong><a href="https://github.com/kianWei721/Vultimera">Vultimera</a></strong><br>AI image workflows</td>
+      <td><a href="https://github.com/kianWei721/Vultimera/blob/a8936e1640c911632c9db19e5de538c70d451f34/tests/credits/run.ts#L253-L288">What if a user submits twice?</a><br>Concurrent requests with the same idempotency key create one task and reserve credits only once.</td>
+    </tr>
   </tbody>
 </table>
 
