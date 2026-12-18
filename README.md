@@ -1,31 +1,56 @@
-# Hi, I'm Kian
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/desk-still.svg">
+  <img align="right" width="32%" src="./assets/desk.svg" alt="Kian at his laptop with a cup of coffee and a sleeping orange cat">
+</picture>
 
-**Java Backend Engineer · AI Infrastructure & Agent Engineering**
+# Hi, I’m Kian
 
-I build backend systems and explore how AI agents can be made reliable, observable, and controllable in real engineering workflows. My projects focus on execution governance, retrieval quality, model routing, and AI-powered applications.
+I build AI agents and model gateways in Java.
 
-## Featured projects
+When I connected [AgentForge](https://github.com/kianWei721/agentforge) to WeCom, I had a question.
 
-| Project | Focus | Status |
-| --- | --- | --- |
-| [AgentForge](https://github.com/kianWei721/agentforge) | Java agent runtime, durable execution, tool governance, RAG and evaluation | Experimental, active development |
-| [Model Gateway](https://github.com/kianWei721/model-gateway) | LLM routing, failure-aware fallback, budget accounting and auditability | Engineering demo |
-| [EngRAG Studio](https://github.com/kianWei721/engrag-studio) | Versioned knowledge, evidence-backed answers and reproducible RAG evaluation | Local engineering preview |
-| [AI Drama Studio](https://github.com/kianWei721/ai-drama-studio) | Story Studio and Pro Canvas for AI comic-drama production workflows | Under development |
-| [Inside an Agent Harness](https://github.com/kianWei721/agent-harness-study) | Agent runtime architecture, comparative research and an educational implementation | Research project |
-| [OSS Contribution Lab](https://github.com/kianWei721/oss-contribution-lab) | Evidence-driven open-source issue reproduction, validation and contribution workflows | Engineering methodology |
+**A customer asks for a human three times. How many tickets should we open?**
 
-## Engineering focus
+I keep [one open ticket per conversation](https://github.com/kianWei721/agentforge/blob/master/docs/V0.14-wecom-handoff.md#2-关键取舍) and count each request. A support agent only has to claim the ticket once.
 
-- **Backend systems:** Java, Spring Boot, relational databases, caching and distributed-system fundamentals.
-- **AI engineering:** agent runtime, tool governance, model gateways, retrieval pipelines and evaluation.
-- **Reliability:** failure classification, idempotency, traceability, reproducible tests and explicit system boundaries.
-- **Product development:** translating product requirements into domain contracts, architecture and iterative delivery.
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="235">🧰 Projects</th>
+      <th align="left" width="650">📖 Engineering notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong><a href="https://github.com/kianWei721/agentforge">AgentForge</a></strong><br>Agent runtime</td>
+      <td><a href="https://github.com/kianWei721/agentforge/blob/master/docs/V0.13-agent-through-gateway.md#6-测试与验证">Two calls, one request</a><br>When a mock gateway reported an unknown outcome, the runtime blocked the retry.</td>
+    </tr>
+    <tr>
+      <td><strong><a href="https://github.com/kianWei721/model-gateway">Model Gateway</a></strong><br>LLM routing</td>
+      <td><a href="https://github.com/kianWei721/model-gateway#关键取舍">Could a retry cost double?</a><br>A timeout can still incur a charge. I log the estimate and check the invoice later.</td>
+    </tr>
+    <tr>
+      <td><strong><a href="https://github.com/kianWei721/engrag-studio">EngRAG Studio</a></strong><br>RAG evaluation</td>
+      <td><a href="https://github.com/kianWei721/engrag-studio/blob/main/tasks/phase-01.md#b05-c-观测完成语义待修订">Right source, wrong answer</a><br>In one of 20 test cases, the model read “384 dimensions” and answered “512.”</td>
+    </tr>
+  </tbody>
+</table>
 
-## Current direction
+<p align="center">
+  <picture>
+    <source media="(max-width: 900px)" srcset="./assets/tech-stack-mobile.svg">
+    <img src="./assets/tech-stack.svg" width="100%" alt="My tech stack includes Java, Spring, Python, TypeScript, Vue, MySQL, Redis, Elasticsearch, React and Docker.">
+  </picture>
+</p>
 
-Exploring practical AI infrastructure and agent-based workflows, with an emphasis on reproducible engineering evidence rather than unsupported production claims. Each project documents its own progress, limitations and verification procedures.
+🎬 I’m also building [AI Drama Studio](https://github.com/kianWei721/ai-drama-studio). I use still frames to test the pacing of a scene before choosing which shots to render.
 
----
+<details>
+<summary>🧪 What if you deny a tool request?</summary>
 
-Java 后端开发者，关注 AI 基础设施、智能体工程、RAG 评测和系统可靠性。欢迎围绕上述开源项目交流技术设计、工程实践和改进建议。
+I built a [small offline demo](https://github.com/kianWei721/agent-harness-study#quick-start-run-the-offline-demo) to show how the agent gets the reason for the denial and can choose its next step. You can run it without a model or API key.
+
+</details>
+
+[Repositories](https://github.com/kianWei721?tab=repositories) · [Bug notes](https://github.com/kianWei721/oss-contribution-lab) · [3dtiles PR](https://github.com/fanvanzh/3dtiles/pull/418)
+

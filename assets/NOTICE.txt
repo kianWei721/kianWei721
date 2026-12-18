@@ -1,0 +1,38 @@
+Technology logos in tech-stack.svg and tech-stack-mobile.svg come from the Devicon project.
+https://github.com/devicons/devicon
+
+Java  https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg
+Spring  https://github.com/devicons/devicon/blob/master/icons/spring/spring-original.svg
+MySQL  https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg
+Redis  https://github.com/devicons/devicon/blob/master/icons/redis/redis-original.svg
+Elasticsearch  https://github.com/devicons/devicon/blob/master/icons/elasticsearch/elasticsearch-original.svg
+Python  https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg
+TypeScript  https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg
+Vue  https://github.com/devicons/devicon/blob/master/icons/vuejs/vuejs-original.svg
+React  https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg
+Docker  https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg
+
+The logos identify technologies used in public projects. All product names
+and marks belong to their respective owners. No endorsement is implied.
+Icon artwork is distributed under the following Devicon license.
+
+The MIT License (MIT)
+
+Copyright (c) 2015 konpa
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

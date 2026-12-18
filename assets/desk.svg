@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="342" viewBox="0 0 540 342" role="img" aria-labelledby="title">
+  <title id="title">Kian at his laptop with a coffee and a sleeping orange cat at sunset</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f9b987"/><stop offset=".49" stop-color="#ffde9c"/><stop offset="1" stop-color="#fff5ce"/>
+    </linearGradient>
+    <linearGradient id="pc" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#45526a"/><stop offset="1" stop-color="#29354a"/>
+    </linearGradient>
+    <linearGradient id="sweater" x2=".75" y2="1">
+      <stop stop-color="#58c7b4"/><stop offset="1" stop-color="#228380"/>
+    </linearGradient>
+    <clipPath id="view"><path d="M59 287V184C59 83 159 26 272 26S482 91 482 193V287Z"/></clipPath>
+    <style>
+      .outline{stroke:#252941;stroke-width:5.5;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#252941;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .eye{transform-box:fill-box;transform-origin:center}
+      .breath{transform-origin:434px 291px}
+      @keyframes blink{0%,44%,47%,100%{transform:scaleY(1)}45.5%{transform:scaleY(.1)}}
+      @keyframes steam{0%{transform:translate(0,5px);opacity:0}35%{opacity:.95}100%{transform:translate(3px,-12px);opacity:0}}
+      @keyframes sleep{0%,100%{transform:scaleY(.97)}50%{transform:scaleY(1.04)}}
+      @keyframes cursor{50%{opacity:0}}
+      @media (prefers-reduced-motion:no-preference){
+        .eye{animation:blink 5.8s infinite}
+        .smoke{animation:steam 3.4s ease-out infinite}
+        .smoke.next{animation-delay:-1.8s}
+        .breath{animation:sleep 3.8s ease-in-out infinite}
+        .cursor{animation:cursor 1.45s steps(1) infinite}
+      }
+    </style>
+  </defs>
+  <!-- 暮色里的窗景 -->
+  <g clip-path="url(#view)">
+    <rect x="54" y="22" width="440" height="270" fill="url(#sky)"/>
+    <circle fill="#fff6cf" cx="391" cy="117" r="48"/>
+    <path fill="#fff4d7" d="M44 119H204c-3-12-10-17-29-14-3-24-37-31-49-6-21-1-27 7-29 13Zm304 29h154v-53c-34 0-54 4-59 26-22-7-31-1-36 13-14-6-25-3-28 7Z"/>
+    <path fill="#f1a17b" d="M32 223 104 164Q114 158 128 166L147 174 218 135 326 186 390 151 411 159 463 127 499 134V314H32Z"/>
+    <path fill="#c77866" d="M0 213 160 182 193 211 273 195 351 194 432 164 499 191V311H0Z"/>
+    <g fill="#875d63">
+      <path d="M58 195H89V206H133V181H166V221H191V194H225V279H59ZM362 225V206H396V184H419V203H433V172H463V158H478V207H493V290H362Z"/>
+      <path d="M439 179V165H446V151H450V165H455V175Z"/>
+    </g>
+    <path stroke="#ffd990" stroke-width="6" stroke-dasharray="6 7" d="M139 193H162 M139 206H162 M438 185H456 M438 196H456 M402 195H418 M402 208H418 M469 171H484"/>
+    <path d="M58 252Q151 207 198 266L381 247Q431 184 501 225V309H48Z" fill="#446268"/>
+  </g>
+  <path d="M365 73q9-4 16 4 2-8 13-11m9 26q6-4 11 2 3-6 9-7" stroke="#855252" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+  <!-- 书桌、绿植 -->
+  <ellipse cx="286" cy="318" rx="193" ry="12" fill="#132e40" opacity=".13"/>
+  <g class="outline">
+    <path fill="#cf8059" d="M37 282H505Q518 282 518 295V300Q518 309 505 309H37Q24 309 24 299V294Q24 282 37 282Z"/>
+    <rect x="24" y="280" width="494" height="16" rx="8" fill="#ffcc89"/>
+    <path d="M95 235Q83 168 33 169Q32 210 95 235" fill="#54b692"/>
+    <path d="M96 228Q69 158 103 139Q133 165 96 228" fill="#94d99b"/>
+    <path d="M97 235Q104 183 147 183Q153 223 97 235" fill="#33988a"/>
+    <path d="M60 188Q88 209 94 235M101 170 96 232M123 204 98 233" class="thin"/>
+    <path d="M61 228H128L120 276Q118 285 111 285H78Q69 285 68 277Z" fill="#e48152"/>
+    <rect x="56" y="224" width="77" height="15" rx="5" fill="#ffae6e"/>
+  </g>
+  <!-- 连帽衫和头发 -->
+  <g class="outline">
+    <path d="M177 284Q178 227 225 208L263 193 313 192Q358 192 376 227L403 286Z" fill="url(#sweater)"/>
+    <path d="M234 189Q199 178 194 201Q192 222 265 234L293 207Z" fill="#72d5bd"/>
+    <path d="M252 178 250 207Q277 237 307 206V170Z" fill="#e69a72"/>
+    <path d="M291 226Q299 198 332 189Q356 180 368 201Q374 216 351 225L311 238" fill="#60ceb7"/>
+    <path d="M330 229Q312 232 307 251L300 283M355 257 359 283" class="thin"/>
+    <path d="M312 228Q335 245 327 268" stroke="#fff1ce" stroke-width="4.7" fill="none"/>
+    <g transform="rotate(-6 272 145)">
+      <path fill="#26283c" d="M215 164Q183 153 198 120L181 122Q199 109 198 89Q203 58 233 60 221 54 221 44L251 49Q264 21 315 38L302 44Q343 42 355 82L367 76Q365 99 356 106 363 113 366 135L353 130Q352 160 328 176Z"/>
+      <path fill="#ffca99" d="M211 128Q212 78 269 70Q335 62 337 127L328 159Q315 205 266 205Q211 204 210 161Z"/>
+      <path d="M326 131Q352 116 352 142Q348 165 326 161" fill="#ffbb8d"/>
+      <path d="M336 141 332 148" class="thin"/>
+      <path fill="#26283c" d="M205 148 195 127Q190 95 232 62Q283 35 330 78L344 118 326 143 320 115Q306 100 306 79C298 104 278 114 266 116L278 90Q256 109 230 112L244 88Q210 120 205 148Z" stroke="none"/>
+      <path d="M210 130Q214 107 244 88L230 112Q258 107 278 90L266 116Q294 109 306 79Q304 101 320 115L326 140" fill="none"/>
+      <path d="M210 89Q217 68 242 70M253 65Q270 42 299 52M318 60Q338 65 343 85" fill="none" stroke="#565265" stroke-width="7"/>
+      <path d="M220 77 231 73M271 53 280 51" stroke="#89797c" stroke-width="4" fill="none"/>
+      <path d="M232 192Q243 198 267 199T308 187Q279 211 248 201Z" fill="#f5af84" stroke="none"/>
+      <g stroke="none" fill="#f08770" opacity=".76"><ellipse cx="219" cy="165" rx="9" ry="5"/><ellipse cx="299" cy="165" rx="12" ry="5"/></g>
+      <g fill="#252941" stroke="none">
+        <g class="eye"><ellipse cx="231" cy="145" rx="5.3" ry="8"/><ellipse cx="281" cy="145" rx="5.3" ry="8"/></g>
+      </g>
+      <g fill="none" stroke-width="5">
+        <rect x="204" y="123" width="44" height="38" rx="15"/>
+        <rect x="264" y="123" width="50" height="38" rx="15"/>
+        <path d="M248 136Q256 132 264 136M315 134 330 130"/>
+      </g>
+      <path d="M212 137 218 131M274 136 279 131" stroke="#fffcef" stroke-width="4" fill="none"/>
+      <path d="M253 151 249 158 253 159" stroke="#c87455" stroke-width="3.5" fill="none"/>
+      <path d="M252 174Q265 181 276 171" class="thin"/>
+    </g>
+  </g>
+  <!-- 终端提示符和微光 -->
+  <g transform="translate(125 103) rotate(-7)">
+    <rect x="-40" y="-21" width="81" height="49" rx="14" class="outline" fill="#28344a"/>
+    <path d="M-21-6-9 4-21 14" stroke="#77e6c6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path class="cursor" d="M2 14H20" stroke="#fff4d7" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+  <g fill="#ffbf4e" stroke="#643f34" stroke-width="2.5" stroke-linejoin="round">
+    <path d="m68 80 4 12 10 4-10 4-4 12-4-12-10-4 10-4Z"/>
+    <path d="m480 103 4 10 11 4-11 4-4 12-4-12-10-4 10-4Z"/>
+  </g>
+  <!-- 笔记本和热咖啡 -->
+  <g class="outline">
+    <path d="M121 205Q119 195 130 195H271Q281 195 283 206L301 280H318Q327 280 324 287Q321 294 312 294H150Q140 294 138 283Z" fill="url(#pc)"/>
+    <path d="M144 282H303" class="thin"/>
+    <path d="M200 233 190 242 204 251M231 233 245 242 235 251M220 230 214 253" stroke="#a5f8d4" stroke-width="5.7" fill="none"/>
+    <path d="M139 206H191" stroke="#65738a" stroke-width="3.8"/>
+    <path d="M61 258Q40 251 40 267T62 279" fill="#fff2cf"/>
+    <path d="M56 253H104V278Q103 293 91 293H71Q57 293 56 277Z" fill="#fff1d0"/>
+    <path d="M71 268Q71 262 78 267L85 274 78 280 71 273Z" stroke="none" fill="#e56747"/>
+  </g>
+  <g stroke="#fff7dc" stroke-width="5" fill="none" stroke-linecap="round">
+    <path class="smoke" d="M73 245Q80 239 73 231T73 216"/>
+    <path class="smoke next" d="M88 245Q95 238 88 229T89 215"/>
+  </g>
+  <!-- 睡着的橘猫 -->
+  <g class="outline">
+    <g class="breath">
+      <path fill="#ffab53" d="M390 263Q408 216 451 226T489 279Q485 292 473 292H401Z"/>
+      <path d="M435 229 438 246M454 232 457 246M471 241 473 252" stroke="#d5753d" stroke-width="8" fill="none"/>
+      <path fill="#f7a451" d="M438 290Q465 271 489 274C509 276 513 247 502 246Q494 245 494 258C483 251 454 261 442 266"/>
+    </g>
+    <path d="M344 267 347 233 371 246Q382 242 396 247L417 233 422 264Q428 294 381 294 338 295 344 267Z" fill="#ffb75f"/>
+    <path d="M359 285Q375 272 383 275 394 272 407 285Q402 292 383 292T359 285Z" fill="#ffe4b0" stroke="none"/>
+    <path d="M372 249 375 256M390 249 388 256" stroke="#c46a3d" stroke-width="5"/>
+    <path d="M356 268Q362 274 369 268M393 268Q400 274 406 268M379 275 383 278 387 275M350 277 335 274M414 277 428 274" class="thin"/>
+    <path d="M413 293Q415 281 425 282 433 282 434 293Z" fill="#ffe2b8" stroke-width="4"/>
+  </g>
+  <path d="M391 212h15l-14 12h15M414 190h11l-11 10h12" class="thin"/>
+</svg>
