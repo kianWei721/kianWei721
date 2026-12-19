@@ -49,9 +49,13 @@ I keep [one open ticket per conversation](https://github.com/kianWei721/agentfor
 
 🎬 I’m also building [AI Drama Studio](https://github.com/kianWei721/ai-drama-studio). I use still frames to test the pacing of a scene before choosing which shots to render.
 
-**Android reverse engineering & security research**
+**Reverse Engineering & Security Research**
 
-In my personal projects, I compare Android app versions and trace how clients interact with servers. I use Python to reproduce behavior and document which checks belong on the server.
+- Android application reverse engineering and runtime analysis
+- Godot engine internals and client-side architecture
+- Network protocol analysis and client-server synchronization
+- Application security and business logic assessment
+- Python automation and multi-instance task management
 
 <details>
 <summary>🧪 What if you deny a tool request?</summary>
